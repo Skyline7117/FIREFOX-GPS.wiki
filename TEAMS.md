@@ -1,5 +1,10 @@
 Présentation de toutes l'équipes projet
 
+
+adresse mail générique: firefoxgpss@gmail.com
+
+firefoxgps2016
+
 |Catégorie|Rôle|Nom|Mail|
 |---|---|---|---|
 |Ensseingnant|Responssable projet|Didier Courtaud|didier.courtaud@univ-evry.fr|
