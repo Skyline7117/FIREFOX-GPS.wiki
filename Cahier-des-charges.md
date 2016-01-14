@@ -5,8 +5,8 @@ Les contraintes sont les suivantes :
     Les cartes utilisées sont celles d'Open Street Map
     Ces cartes doivent pouvoir être utilisées en ligne ou hors ligne
         Si le smartphone est connecté à un réseau, on ira chercher les cartes sur Internet
-        Si le smartphone n'est pas connecté à un réseau, on ira chercher les cartes sur la carte SD 
-        du téléphone
+        Si le smartphone n'est pas connecté à un réseau, on ira chercher les cartes sur la carte 
+        SD du téléphone
     Bien sur l'application doit être responsive puisquelle doit s'afficher sur smartphone
 
 Du fait des contraintes technologiques imposées par Firefox OS ( Javascript est le seul langage de programmation possible ), il faut trouver les librairies Javascript permettant l'affichage des cartes, le calcul de l'itinéraire, le géocodage et la récupération du signal GPS.
