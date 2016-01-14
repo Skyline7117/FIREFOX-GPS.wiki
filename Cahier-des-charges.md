@@ -2,6 +2,8 @@
 
 Le but de ce projet est de réaliser une application Firefox OS permettant de sélectionner un itinéraire et de le suivre en temps réel avec recalcul si nécessaire. Toute l'application et les données qu'elle utilise doivent être libres ; l'application sera placée sous license CC-BY-NC-SA.
 
+ Cette application est susceptible d'être publiée sur le [Market Place de Firefox OS](https://marketplace.firefox.com/?lang=fr-fr)
+
 ### Contraintes
 
 Les contraintes sont les suivantes:
