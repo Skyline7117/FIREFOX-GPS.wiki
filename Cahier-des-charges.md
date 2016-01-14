@@ -13,7 +13,9 @@ Du fait des contraintes technologiques imposées par Firefox OS ( Javascript est
 
 Le choix s'est porté sur l'environnement Leaflet qui fournit ces quatre fonctionnalités :
 
-    Affichage des cartes Open Streetmap : Leaflet
+    Affichage des cartes Open Streetmap : 
     Calcul des itinéraires : Leaflet Routing Machine
     Géocodage : Leaflet Control Geocoder
     Récupération du signal GPS : Leaflet GPS
+
+[Leaflet](http://leafletjs.com/)
