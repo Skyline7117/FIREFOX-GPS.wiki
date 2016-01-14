@@ -5,7 +5,7 @@ Le but de ce projet est de réaliser une application Firefox OS permettant de s�
 ### Contraintes
 
 Les contraintes sont les suivantes:
-* Les cartes utilisées sont celles d'Open Street Map
+* Les cartes utilisées sont celles d'[Open Street Map](http://openstreetmap.fr/)
 * Ces cartes doivent pouvoir être utilisées en ligne ou hors ligne
 Si le smartphone est connecté à un réseau, on ira chercher les cartes sur Internet
 Si le smartphone n'est pas connecté à un réseau, on ira chercher les cartes sur la carte SD du téléphone
