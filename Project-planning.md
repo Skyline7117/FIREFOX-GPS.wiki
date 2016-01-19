@@ -1,12 +1,11 @@
 Cet page à pour objectif projet pour chaque semaine afin qu'elle soit visible de toute l'équipe projet
 
-|Jalon 1|
-|---|
-|Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs
-* Extraire les cartes OSM de la région parisienne et de la région niçoise ici
-* Apprendre à afficher une carte OSM dans une page HTML avec Leaflet
-* Apprendre à calculer ( et à recalculer en temps réel ) des routes
-* Apprendre à géocoder et à récupéer le signal GPS du smartphone|
+|`jalon 1`|Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs|
+|---|:---||
+||Extraire les cartes OSM de la région parisienne et de la région niçoise ici|
+||Apprendre à afficher une carte OSM dans une page HTML avec Leaflet|
+||Apprendre à calculer ( et à recalculer en temps réel ) des routes|
+||Apprendre à géocoder et à récupéer le signal GPS du smartphone|
 
 
 ### Jalon 2
