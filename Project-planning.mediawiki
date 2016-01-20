@@ -1,7 +1,7 @@
 Cet page à pour objectif projet pour chaque semaine afin qu'elle soit visible de toute l'équipe projet.
 
 On peut retrouver dans les différents jalon, les 3 phases du projet '''''FIREFOX-GPS'''''. Mais il faut aussi prendre en comptes des élements externes qui sont:
-*La mise en place d'un dispositif de communication vaible entre les membre du projet situé à Evry et dà e Nice
+*La mise en place d'un dispositif de communication viable entre les membre du projet situé à Evry et dà e Nice
 *La mise en place d'un outils de travail collaboratif avec toutes les phase de formation pour les membre de Nice
 ----
 
