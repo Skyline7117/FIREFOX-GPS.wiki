@@ -1,23 +1,6 @@
 Cet page à pour objectif projet pour chaque semaine afin qu'elle soit visible de toute l'équipe projet
 
-#JALON 1
-| Objectif|Réalisé le|Détails| 
-|:---:|:---:|:---| 
-|18/01/2016 | 18/01/2016| Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs | 
-|18/01/2016 | 18/01/2016| Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs|
-|18/01/2016 | 18/01/2016| Extraire les cartes OSM de la région parisienne et de la région niçoise ici |
-|25/01/2016 | N/A | Apprendre à calculer ( et à recalculer en temps réel ) des routes |
-|01/02/2016 | N/A | Apprendre à géocoder et à récupéer le signal GPS du smartphone|
-
-# JALON 2
-| Objectif|Réalisé le|Détails| 
-|:---:|:---:|:---| 
-|08/02/2016| N/A| Intégrer ces quatres composants en une seule application capable de fonctionner online en téléchargeant les cartes nécessaires déduites de la géolocalisation du smartphone
-
-  
-  
-
-
+== JALON 1 ==
 {| class="wikitable"
 ! colspan="3" | '''JALON 1'''
 |-
@@ -47,6 +30,7 @@ Cet page à pour objectif projet pour chaque semaine afin qu'elle soit visible d
 |}
 ----
 
+== JALON 2 ==
 {| class="wikitable"
 ! colspan="3" | JALON 2
 |-
@@ -61,6 +45,7 @@ Cet page à pour objectif projet pour chaque semaine afin qu'elle soit visible d
 |}
 ----
 
+== JALON 3 ==
 {| class="wikitable"
 ! colspan="3" | JALON 3
 |-
