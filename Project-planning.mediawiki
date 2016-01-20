@@ -52,18 +52,6 @@ Dans cet deuxième partie, il ns'agit de recomposé tous les différents module 
 |-
 |}
 ----
-{|class="wikitable sortable alternance" 
-!Pays
-!Capitale
-|-
-|France || Paris
-|-
-|Allemagne || Berlin
-|-
-|République galactique|| Coruscant
-|-
-|Empire romain || Rome
-|}
 Dans cet troisième et dernière partie, il s'agit de rajouter une nouvelle fonctionnalité qui doit permettre à l'application de fonctionner offline
 
 {| class="wikitable" border="2"
