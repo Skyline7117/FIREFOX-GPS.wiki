@@ -5,18 +5,17 @@ On peut retrouver dans les différents jalon, les 3 phases du projet '''''FIREFO
 *La mise en place d'un outils de travail collaboratif avec toutes les phase de formation pour les membre de Nice
 ----
 
-
 Dans cet première partie, l'objectif est de se familiarisé avec les différents outils.
 
 {| class="wikitable" border="2" 
 ! colspan="3" |  Jalon 1
 |-
 | '''Objectif'''
-| '''Réalisé le''' 
+| '''Réalisé''' 
 | '''Détails'''
 |- 
 | 18/01/2016
-| 18/01/2016
+| 18/01/2016 
 | Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs
 |-
 | 18/01/2016
@@ -43,7 +42,7 @@ Dans cet deuxième partie, il ns'agit de recomposé tous les différents module 
 ! colspan="3" |  Jalon 2
 |-
 | '''Objectif'''
-| '''Réalisé le'''
+| '''Réalisé''' 
 | '''Détails'''
 |-
 | 08/02/2016
@@ -52,13 +51,14 @@ Dans cet deuxième partie, il ns'agit de recomposé tous les différents module 
 |-
 |}
 ----
+
 Dans cet troisième et dernière partie, il s'agit de rajouter une nouvelle fonctionnalité qui doit permettre à l'application de fonctionner offline
 
 {| class="wikitable" border="2"
 ! colspan="3" |  Jalon 3
 |-
 | '''Objectif'''
-| '''Réalisé le'''
+| '''Réalisé'''
 | '''Détails'''
 |-
 | 08/02/2016
