@@ -12,7 +12,7 @@ Cet page à pour objectif projet pour chaque semaine afin qu'elle soit visible d
 | Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs
 |-
 | 18/01/2016
-| 18/01/216
+| 18/01/2016
 | Extraire les cartes OSM de la région parisienne et de la région niçoise ici
 |-
 | 18/01/2016
