@@ -21,7 +21,7 @@ Une fois l'application télécharger, l'installation de l'application se fera au
 
 ###Connexion
 
-Lorsque l'utilisateur ouvre l'application, il arrive sur la page d'identification suivante 
-
+Lorsque l'utilisateur ouvre l'application, il arrive sur la page d'identification suivante
+![](http://monroeohhistoricalsociety.org/wp-content/uploads/2015/10/Coming-Soon.png)
 
 Mise à jour du profils
