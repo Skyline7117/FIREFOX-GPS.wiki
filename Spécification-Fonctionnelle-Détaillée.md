@@ -53,6 +53,10 @@ Dans ce cas l'utilisateur à deux possibilités
 `Itinéraire :`Par défaut avec la position actuelle
 et une deuxième bar pour saisir l'adresse
 
+`Ou sont mes amis`
+
+
+
 
 
 
