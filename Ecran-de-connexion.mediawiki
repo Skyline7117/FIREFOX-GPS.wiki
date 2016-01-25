@@ -6,7 +6,7 @@ Cheminement dans l'application : <code> ECRAN : > Connexion </code>
 * L'utilisateur n'est pas connecté
 * L'utilisateur est déjà connecté
 
-<br />{|class="wikitable
+<br />{|class="wikitable"
 ! colspan="2" |  L'utilisateur n'est pas connecté
 |-
 | <code> BOUTON : Création de compte</code> 
@@ -36,5 +36,25 @@ Une fois le contrôle effectuer, l'utilisateur arrive sur l'écran <code> ECRAN 
 Pour les champs adresse mail et mot de passe, une vérifications est effectuer lorsque l'utilisateur clique sur le bouton <code>Connexion</code> 
 
 Une fois le contrôle effectuer, l'utilisateur arrive sur l'écran <code> ECRAN : > Accueil </code>
+|-
+|}
+
+
+<br />{|class="wikitable"
+! colspan="2" |  L'utilisateur est connecté
+|-
+| <code> BOUTON : Continuer en tant que ""</code> 
+| Ce bouton permet de reprendre une section suivant deux règles de gestion:
+* Règle de gestion 1 : <code>L'utilisateur ne s'est pas déconnecter</code> 
+* Règle de gestion 2 : <code>L'utilisateur était connecté il y a moins de 48h</code>
+
+Pour les champs adresse mail et mot de passe, une vérifications est effectuer lorsque l'utilisateur clique sur le <code>BOUTON : Continuer en tant que ""</code> 
+
+Une fois le contrôle effectuer, l'utilisateur arrive sur l'écran <code> ECRAN : > Accueil </code>
+
+|-
+|<code> BOUTON : Déconnexion</code> 
+| Ce bouton permet de se déconnecté de l'application afin d'arriver sur  l'écran <code> ECRAN : > Connexion </code>. L'utilisateur pourra ainsi se connecté avec d'autre identifiant.
+
 |-
 |}
