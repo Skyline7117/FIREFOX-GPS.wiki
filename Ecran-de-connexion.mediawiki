@@ -1,19 +1,40 @@
--Ecran de connexion-
+== Ecran de connexion==
 
-{{Pour info}}
+Cheminement dans l'application : <code> ECRAN : > Connexion </code>
 
-{| class="wikitable"
-! colspan="2" |  Spécifications fonctionnelle détaillé
+<br /> Lors du lancement de l'application, l'utilisateur arrive sur cet page. Deux cas sont alors possible:
+* L'utilisateur n'est pas connecté
+* L'utilisateur est déjà connecté
+
+<br />{|class="wikitable
+! colspan="2" |  L'utilisateur n'est pas connecté
 |-
-|width="30%"| Accès
-| > Connexion
-|-
+| <code> BOUTON : Création de compte</code> 
+| Ce bouton permet de créer des identifiant de connexion en renseignant les champs présent sur un nouvelle écran:
+* Champs : <code>Nom</code> 
+* Champs : <code>Prénom</code>
+* Champs : <code>Adresse mail</code>  
+* Champs : <code>Mot de passe</code> 
+* Champs : <code>Confirmer mot de passe</code>
+
+Pour les champs adresse mail et mot de passe, une vérifications est effectuer lorsque l'utilisateur clique sur le <code>BOUTON : Valider</code> 
+
+Une fois le contrôle effectuer, l'utilisateur arrive sur l'écran <code> ECRAN : > Connexion </code> ou il pourra enfin ce connecté à l'aide de ses nouveau identifiant
 
 |-
-| Détail
-| L'écran de connexion permet de se connecté à l'application selon 3 cas possible
+|<code> BOUTON : Connexion avec son compte Gmail</code> 
+| Ce bouton permet de récupérer les information du compte Gmail et de se connecter directement à l'application
+
+Une fois le contrôle effectuer, l'utilisateur arrive sur l'écran <code> ECRAN : > Accueil </code>
 |-
-|
-| 
+|-
+| <code> BOUTON : Connexion</code> 
+| Ce bouton permet de se connecter après avoir saisi les champs:
+* Champs<code>Adresse mail</code>  
+* Champs<code>Mot de passe</code> 
+
+Pour les champs adresse mail et mot de passe, une vérifications est effectuer lorsque l'utilisateur clique sur le bouton <code>Connexion</code> 
+
+Une fois le contrôle effectuer, l'utilisateur arrive sur l'écran <code> ECRAN : > Accueil </code>
 |-
 |}
