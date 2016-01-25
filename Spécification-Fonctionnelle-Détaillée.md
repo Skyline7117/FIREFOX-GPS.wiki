@@ -24,4 +24,28 @@ Une fois l'application télécharger, l'installation de l'application se fera au
 Lorsque l'utilisateur ouvre l'application, il arrive sur la page d'identification suivante
 ![](http://monroeohhistoricalsociety.org/wp-content/uploads/2015/10/Coming-Soon.png)
 
-Mise à jour du profils
+Sur l'écran de connexion, il y a trois cas possible
+
+1. Première connexion, l'utilisateur n'est pas connecté mais possède déjà un compte: 
+Dans ce cas l'utilisateur peux cliquer sur le bouton `Connexion avec Gmail`. L'utilisateur donc renseigner ses identifiants.
+Une autorisation devra demander la récupération des donnée contact
+
+2. L'utilisateur n'est pas connecté mais possède déjà un compte: 
+Dans ce cas l'utilisateur peux cliquer sur le bouton `Connexion avec Gmail`. L'utilisateur donc renseigner ses identifiants.
+
+Si la combinaison adresse mail mot de passe n'est pas valide 
+> Règle de gestion 01: Veuilliez saisir des identifiant valide !
+
+
+3. L'utilisateur s'est déjà connecte avec un identifiant:
+Dans ce cas l'utilisateur à deux possibilités
+`Continuer en tant que ""` pour se reconnecter à l'application avec les mêmes identifiant
+`Changer d'utilisateur` pour revenir dans le premier cas de figure
+
+
+### M
+
+
+
+
+Mise à jour du profil
