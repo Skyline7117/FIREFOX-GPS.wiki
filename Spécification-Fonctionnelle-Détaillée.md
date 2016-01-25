@@ -1,6 +1,7 @@
 Cette page a pour objectif de détailler les différentes fonctionnalités de l'application.
 
 Les différentes fonctionnalités de l'application sont:
+- Connexion
 - Géolocalisation
 - Mode offline
 - Calcul d'itinéraire
