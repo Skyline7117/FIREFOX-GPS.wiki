@@ -1,7 +1,7 @@
 {| class="wikitable" border="2" 
 ! colspan="2" |  Ecran de connexion
 |-
-|width="50%"|Ecran 
+|Ecran 
 |> Connexion
 |-
 | Aperçu
