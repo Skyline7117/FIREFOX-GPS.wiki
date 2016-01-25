@@ -1,13 +1,10 @@
 {| class="wikitable" border="2" 
 ! colspan="2" |  Ecran de connexion
 |-
-| Chemin
-| > Connexion
+|Ecran 
+|> Connexion
 |-
 | Aperçu
 | [[http://edcampmagic.com/wp-content/uploads/2015/10/coming-soon-lg-rotate.png|frame|Ecran de connexion]]
 |}
 ----
-[[http://edcampmagic.com/wp-content/uploads/2015/10/coming-soon-lg-rotate.png|frame|légende]]
-[http://edcampmagic.com/wp-content/uploads/2015/10/coming-soon-lg-rotate.png]
-[http://edcampmagic.com/wp-content/uploads/2015/10/coming-soon-lg-rotate.png]
