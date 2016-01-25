@@ -10,3 +10,18 @@ Les différentes fonctionnalités de l'application sont:
 - Recherche d'une adresse
 - Zoom 
 - Rafraichissement
+- Localisation des ces contacts
+- identification avec un compte gmail ou Facebook
+- suppression des donnée relative au compte
+
+###Télécharger l'application
+
+Pour télécharger l'application, l'utilisateur doit se rendre sur [Market Place de Firefox OS](https://marketplace.firefox.com/?lang=fr-fr) et cliquer sur le lien de téléchargement.
+Une fois l'application télécharger, l'installation de l'application se fera automatiquement.
+
+###Connexion
+
+Lorsque l'utilisateur ouvre l'application, il arrive sur la page d'identification suivante 
+
+
+Mise à jour du profils
