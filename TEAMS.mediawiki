@@ -2,7 +2,7 @@ Présentation de toutes l'équipes projet
 
 
 {| class="wikitable" border="2" 
-! colspan="3" |  Equipe projet
+! colspan="4" |  Equipe projet
 |-
 | '''Catégorie'''
 | '''Rôle''' 
