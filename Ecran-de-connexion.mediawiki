@@ -1,10 +1,19 @@
-{| class="wikitable" border="2" 
-! colspan="2" |  Ecran de connexion
+-Ecran de connexion-
+
+{{Pour info}}
+
+{| class="wikitable"
+! colspan="2" |  Spécifications fonctionnelle détaillé
 |-
-|Ecran 
-|> Connexion
+|width="30%"| Accès
+| > Connexion
 |-
-| Aperçu
-| [[http://edcampmagic.com/wp-content/uploads/2015/10/coming-soon-lg-rotate.png|frame|Ecran de connexion]]
+
+|-
+| Détail
+| L'écran de connexion permet de se connecté à l'application selon 3 cas possible
+|-
+|
+| 
+|-
 |}
-----
