@@ -12,7 +12,8 @@ La fonctionnalité "Géolocalisation" permet de localisé l'utilisateur sur la c
 ! colspan="2" |  Géolocalisation
 |-
 | <code> BOUTON : Géolocalisation </code> 
-| Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur. Un zoom se fait alors sur la carte à l'adresse indiqué: * un point bleu apparait à l'adresse de géolocalisation
+| Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur. Un zoom se fait alors sur la carte à l'adresse indiqué: 
+* <u>un point bleu apparait à l'adresse de géolocalisation</u>
 |-
 |}
 <br />
@@ -27,9 +28,10 @@ Cette fonctionnalité permet de localisé une adresse sur la carte.
 | <code> CHAMPS : Saisir une adresse </code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
 <br />Valeur par défaut du champs: <code> "Veuillez saisir une adresse" </code><br />
-<br />1. La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
-<br />2. Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
-<br />3. Lorsque l'utilisateur clique sur une des adresse proposé, il est rediriger à l'adresse indiqué sur la carte: * un point bleu apparait à l'adresse renseigner
+* La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
+* Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
+* Lorsque l'utilisateur clique sur une des adresse proposé, il est rediriger à l'adresse indiqué sur la carte
+* <u>un point bleu apparait à l'adresse renseigner</u>
 |-
 |}
 <br />
@@ -43,29 +45,22 @@ Cette fonctionnalité permet de calculer un itinéraire de pour une trajet piét
 |-
 | <code> CHAMPS : Adresse de départ </code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
-<br />Valeur par défaut du champs: <code> "Veuillez saisir une adresse de départ" </code><br />
-<br />1. La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
-<br />2. Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
-<br />3. Lorsque l'utilisateur clique sur une des adresse proposé, il est rediriger à l'adresse indiqué sur la carte
+* Valeur par défaut du champs: <code> "Veuillez saisir une adresse de départ" </code><br />
+* La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
+* Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 |-
 | <code> CHAMPS : Adresse d'arriver </code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
-<br />Valeur par défaut du champs: <code> "Veuillez saisir une adresse d'arriver" </code><br />
-<br />1. La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
-<br />2. Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
-<br />3. Lorsque l'utilisateur clique sur une des adresse proposé, il est rediriger à l'adresse indiqué sur la carte
+* Valeur par défaut du champs: <code> "Veuillez saisir une adresse d'arriver" </code><br />
+* La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
+* Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 |-
 | <code> BOUTON : Calcul itinéraire </code> 
-| Ce bouton permet de calculer l'itinéraire à partir des deux adresse indiquer <br />
+| Ce bouton permet de calculer l'itinéraire à partir des deux adresse indiquer en prenant en compte les cartes piéton<br />
 <br /> Une fois le calcul de l'itinéraire effectuer:
-* un tracer en bleu de l'itinéraire se dessine sur la carte</code><br />
-* un point vert apparait à l'adresse de départ
-* un point rouge apparait à l'adresse d'arriver 
+* <u>un tracer en bleu de l'itinéraire se dessine sur la carte</u>
+* <u>un point vert apparait à l'adresse de départ</u>
+* <u>un point rouge apparait à l'adresse d'arriver</u> 
 |}
 
 <br />
-
-Extraire les cartes OSM de la région parisienne et de la région niçoise ici
-18/01/2016	18/01/2016	Apprendre à afficher une carte OSM dans une page HTML avec Leaflet
-25/01/2016	N/A	Apprendre à calculer ( et à recalculer en temps réel ) des routes
-01/02/2016	N/A	Apprendre à géocoder et à récupéer le signal GPS du smartphone
