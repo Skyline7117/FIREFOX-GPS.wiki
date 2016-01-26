@@ -118,7 +118,7 @@ Plusieurs élément sont à prendre en compte sur la carte
 * mise à jour régulière de la position pendant le trajet 
 |}
 
-====Fonctionnalité : Mode hors-connexionn====
+====Fonctionnalité : Mode hors-connexion====
 
 La fonctionnalité "hors connexion" permet d'utilisé l'application sans être connecté à une réseau internet
 
@@ -132,4 +132,20 @@ La fonctionnalité "hors connexion" permet d'utilisé l'application sans être c
 | Sur la carte : 
 * un indicateur affiche que l'application est utilisé en mode hors-connexion
 |-
+|}
+
+====Fonctionnalité : Sauvegarde de position====
+
+La fonctionnalité "Sauvegarde de position" permet d'enregistrer une position sur la carte dans le but de pouvoir y accéder plus facilement en cliquant dessus ou en faisant une recherche des position sauvegarder.
+
+{|class="wikitable"
+! colspan="2" |  Sauvegarde de position
+|-
+| <code> BOUTON : Sauvegarde de positions</code> 
+| Lorsque l'utilisateur clique sur ce bouton, les coordonnée afficher sur la carte sont enregistrer
+|-
+| <code> Carte : Affichage de la carte</code> 
+| Sur la carte : 
+* une étoile s'affiche sur la carte à l'endroit dont la posions à été sauvegarder
+* en cliquant sur le l'étoile, l'utilisateur peut choisir de supprimer la localisation
 |}
