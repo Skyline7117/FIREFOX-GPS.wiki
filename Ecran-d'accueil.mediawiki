@@ -60,7 +60,14 @@ Cette fonctionnalité permet de calculer un itinéraire de pour une trajet piét
 <br /> Une fois le calcul de l'itinéraire effectuer:
 * <u>un tracer en bleu de l'itinéraire se dessine sur la carte</u>
 * <u>un point vert apparait à l'adresse de départ</u>
-* <u>un point rouge apparait à l'adresse d'arriver</u> 
+* <u>un point rouge apparait à l'adresse d'arriver</u>
+|-
+| <code> Itiniéraire : Affichage de la carte </code> 
+| A partir de l'itinéraire calculer <br />
+<br /> Une fois le calcul de l'itinéraire effectuer:
+* un estimation du temps restant de trajet
+* Les trois prochaine étape du trajet
+* Intégration de la boussole 
 |}
 
 <br />
