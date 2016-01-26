@@ -11,10 +11,10 @@ La fonctionnalité "Géolocalisation" permet de localisé l'utilisateur sur la c
 {|class="wikitable"
 ! colspan="2" |  Géolocalisation
 |-
-| <code> BOUTON : Géolocalisation </code> 
+| <code> BOUTON : Géolocalisation</code> 
 | Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
 |-
-| <code> Carte : Affichage de la carte </code> 
+| <code> Carte : Affichage de la carte</code> 
 | Sur la carte : 
 * Un zoom se fait alors sur la carte à l'adresse indiqué
 *<u>un point bleu apparait à l'adresse de géolocalisation</u>
@@ -30,13 +30,14 @@ Cette fonctionnalité permet de localisé une adresse sur la carte.
 {|class="wikitable"
 ! colspan="2" | Recherche adresse
 |-
-| <code> CHAMPS : Saisir une adresse </code> 
+| <code> CHAMPS : Saisir une adresse</code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
 <br />Valeur par défaut du champs: <code> "Veuillez saisir une adresse" </code><br />
 * La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
 * Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 * Lorsque l'utilisateur clique sur une des adresse proposé, il est rediriger à l'adresse indiqué sur la carte
 |-
+| <code> Carte : Affichage de la carte</code> 
 | Sur la carte : 
 * Un zoom se fait alors sur la carte à l'adresse indiqué
 * <u>un point bleu apparait à l'adresse de géolocalisation</u>
@@ -52,26 +53,26 @@ Cette fonctionnalité permet de calculer un itinéraire pour un trajet '''piéto
 {|class="wikitable"
 ! colspan="2" | Recherche itinéraire
 |-
-| <code> CHAMPS : Adresse de départ </code> 
+| <code> CHAMPS : Adresse de départ</code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
 * Valeur par défaut du champs: <code> "Veuillez saisir une adresse de départ" </code><br />
 * La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
 * Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 |-
-| <code> CHAMPS : Adresse d'arriver </code> 
+| <code> CHAMPS : Adresse d'arriver</code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
 * Valeur par défaut du champs: <code> "Veuillez saisir une adresse d'arriver" </code><br />
 * La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
 * Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 |-
-| <code> BOUTON : Calcul itinéraire </code> 
+| <code> BOUTON : Calcul itinéraire</code> 
 | Ce bouton permet de calculer l'itinéraire à partir des deux adresse indiquer en prenant en compte les cartes '''piéton'''<br />
 <br /> Une fois le calcul de l'itinéraire effectuer:
 * <u>un tracer en bleu de l'itinéraire se dessine sur la carte</u>
 * <u>un point vert apparait à l'adresse de départ</u>
 * <u>un point rouge apparait à l'adresse d'arriver</u>
 |-
-| <code> Carte : Affichage de la carte </code> 
+| <code> Carte : Affichage de la carte</code> 
 | A partir de l'itinéraire calculer, l'itinéraire est afficher sur la carte.<br />
 Plusieurs élément sont à prendre en compte sur la carte
 * un zoom se fait alors sur la carte à l'adresse indiqué: 
@@ -88,26 +89,26 @@ Cette fonctionnalité permet de calculer un itinéraire de pour une trajet '''vo
 {|class="wikitable"
 ! colspan="2" | Recherche itinéraire
 |-
-| <code> CHAMPS : Adresse de départ </code> 
+| <code> CHAMPS : Adresse de départ</code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
 * Valeur par défaut du champs: <code> "Veuillez saisir une adresse de départ" </code><br />
 * La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
 * Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 |-
-| <code> CHAMPS : Adresse d'arriver </code> 
+| <code> CHAMPS : Adresse d'arriver</code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
 * Valeur par défaut du champs: <code> "Veuillez saisir une adresse d'arriver" </code><br />
 * La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
 * Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 |-
-| <code> BOUTON : Calcul itinéraire </code> 
+| <code> BOUTON : Calcul itinéraire</code> 
 | Ce bouton permet de calculer l'itinéraire à partir des deux adresse indiquer en prenant en compte les cartes '''voiture'''<br />
 <br /> Une fois le calcul de l'itinéraire effectuer:
 * <u>un tracer en bleu de l'itinéraire se dessine sur la carte</u>
 * <u>un point vert apparait à l'adresse de départ</u>
 * <u>un point rouge apparait à l'adresse d'arriver</u>
 |-
-| <code> Carte : Affichage de la carte </code> 
+| <code> Carte : Affichage de la carte</code> 
 | A partir de l'itinéraire calculer, l'itinéraire est afficher sur la carte.<br />
 Plusieurs élément sont à prendre en compte sur la carte
 * un zoom se fait alors sur la carte à l'adresse indiqué: 
@@ -117,4 +118,18 @@ Plusieurs élément sont à prendre en compte sur la carte
 * mise à jour régulière de la position pendant le trajet 
 |}
 
-<br />
+====Fonctionnalité : Mode hors-connexionn====
+
+La fonctionnalité "hors connexion" permet d'utilisé l'application sans être connecté à une réseau internet
+
+{|class="wikitable"
+! colspan="2" |  Hors-connexion
+|-
+| <code> BOUTON : Télécharger la carte</code> 
+| Ce bouton permet de télécharger les différentes cartes directement sur le smarthphone pour pouvoir utilisé l'application en mode hors-connexion
+|-
+| <code> Carte : Affichage de la carte</code> 
+| Sur la carte : 
+* un indicateur affiche que l'application est utilisé en mode hors-connexion
+|-
+|}
