@@ -23,29 +23,6 @@ De plus,il faut prendre en compte:
 |-
 |}
 
-====Fonctionnalité : Recherche adresse====
-
-Cette fonctionnalité permet de localisé une adresse sur la carte.
-
-{|class="wikitable"
-! colspan="2" | Recherche adresse
-|-
-| <code> CHAMPS : Saisir une adresse</code> 
-| Ce champs permet de renseigner une chaine de caractère <br />
-<br />Valeur par défaut du champs: <code> "Veuillez saisir une adresse" </code><br />
-* La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
-* Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
-* Lorsque l'utilisateur clique sur une des adresse proposé, il est rediriger à l'adresse indiqué sur la carte
-|-
-| <code> Carte : Affichage de la carte</code> 
-| Sur la carte : 
-* Un zoom se fait alors sur la carte à l'adresse indiqué
-* <u>un point bleu apparait à l'adresse de géolocalisation</u>
-De plus, il faut prendre en compte:
-* intégration de la boussole
-|-
-|}
-
 ====Fonctionnalité : Itinéraire piéton====
 
 Cette fonctionnalité permet de calculer un itinéraire pour un trajet '''piéton''' à l'aide d'une adresse de départ et d'une adresse d'arriver.
@@ -53,11 +30,8 @@ Cette fonctionnalité permet de calculer un itinéraire pour un trajet '''piéto
 {|class="wikitable"
 ! colspan="2" | Recherche itinéraire
 |-
-| <code> CHAMPS : Adresse de départ</code> 
-| Ce champs permet de renseigner une chaine de caractère <br />
-* Valeur par défaut du champs: <code> "Veuillez saisir une adresse de départ" </code><br />
-* La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
-* Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
+| <code> Localisation : Adresse de départ</code> 
+| L'application récupère l'adresse de départ <br />
 |-
 | <code> CHAMPS : Adresse d'arriver</code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
@@ -89,11 +63,8 @@ Cette fonctionnalité permet de calculer un itinéraire de pour une trajet '''vo
 {|class="wikitable"
 ! colspan="2" | Recherche itinéraire
 |-
-| <code> CHAMPS : Adresse de départ</code> 
-| Ce champs permet de renseigner une chaine de caractère <br />
-* Valeur par défaut du champs: <code> "Veuillez saisir une adresse de départ" </code><br />
-* La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
-* Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
+| <code> Localisation : Adresse de départ</code> 
+| L'application récupère l'adresse de départ <br />
 |-
 | <code> CHAMPS : Adresse d'arriver</code> 
 | Ce champs permet de renseigner une chaine de caractère <br />
