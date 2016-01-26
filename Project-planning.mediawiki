@@ -16,27 +16,27 @@ Dans cet première partie, l'objectif est de se familiarisé avec les différent
 |- 
 | 18/01/2016
 | 18/01/2016 
-| Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs
+| Comprendre le fonctionnement les différents modules en les testants de façon unitaire gràce à des simulateurs (Tous)
 |-
 | 18/01/2016
 | 18/01/2016
-| Extraire les cartes OSM de la région parisienne et de la région niçoise ici
+| Extraire les cartes OSM de la région parisienne et de la région niçoise ici (Ziyad)
 |-
 | 18/01/2016
 | 18/01/2016
-| Apprendre à afficher une carte OSM dans une page HTML avec Leaflet
+| Apprendre à afficher une carte OSM dans une page HTML avec Leaflet (Ziyad)
 |-
 | 25/01/2016
 | style="text-align:center;" | N/A
 | Apprendre à calculer ( et à recalculer en temps réel ) des routes
 |-
 | 01/02/2016
-| N/A
-| Apprendre à géocoder et à récupéer le signal GPS du smartphone
+| 25/02/2016
+| Apprendre à géocoder et à récupéer le signal GPS du smartphone (Anthony et Ziyad)
 |-
 | 08/02/2016
 | N/A
-| Elaborations de spécification fonctionnelles détaillé
+| Elaborations de spécification fonctionnelles détaillé (Mohamed Ali)
 |-
 |}
 ----
