@@ -12,14 +12,16 @@ La fonctionnalité "Géolocalisation" permet de localisé l'utilisateur sur la c
 ! colspan="2" |  Géolocalisation
 |-
 | <code> BOUTON : Géolocalisation </code> 
-| Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur. Un zoom se fait alors sur la carte à l'adresse indiqué: 
-* <u>un point bleu apparait à l'adresse de géolocalisation</u>
-
-De plus, il faut prendre en compte:
+| Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
+|-
+| <code> Carte : Affichage de la carte </code> 
+| Sur la carte : 
+* Un zoom se fait alors sur la carte à l'adresse indiqué
+*<u>un point bleu apparait à l'adresse de géolocalisation</u>
+De plus,il faut prendre en compte:
 * intégration de la boussole
 |-
 |}
-<br />
 
 ====Fonctionnalité : Recherche adresse====
 
@@ -34,13 +36,14 @@ Cette fonctionnalité permet de localisé une adresse sur la carte.
 * La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
 * Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 * Lorsque l'utilisateur clique sur une des adresse proposé, il est rediriger à l'adresse indiqué sur la carte
-* <u>un point bleu apparait à l'adresse renseigner</u>
-
+|-
+| Sur la carte : 
+* Un zoom se fait alors sur la carte à l'adresse indiqué
+* <u>un point bleu apparait à l'adresse de géolocalisation</u>
 De plus, il faut prendre en compte:
 * intégration de la boussole
 |-
 |}
-<br />
 
 ====Fonctionnalité : Itinéraire piéton====
 
@@ -71,8 +74,9 @@ Cette fonctionnalité permet de calculer un itinéraire pour un trajet '''piéto
 | <code> Carte : Affichage de la carte </code> 
 | A partir de l'itinéraire calculer, l'itinéraire est afficher sur la carte.<br />
 Plusieurs élément sont à prendre en compte sur la carte
+* un zoom se fait alors sur la carte à l'adresse indiqué: 
 * un estimation du temps restant de trajet
-* Les trois prochaine étapes du trajet
+* les trois prochaine étapes du trajet
 * intégration de la boussole
 * mise à jour régulière de la position pendant le trajet 
 |}
@@ -106,8 +110,9 @@ Cette fonctionnalité permet de calculer un itinéraire de pour une trajet '''vo
 | <code> Carte : Affichage de la carte </code> 
 | A partir de l'itinéraire calculer, l'itinéraire est afficher sur la carte.<br />
 Plusieurs élément sont à prendre en compte sur la carte
+* un zoom se fait alors sur la carte à l'adresse indiqué: 
 * un estimation du temps restant de trajet
-* Les trois prochaine étapes du trajet
+* les trois prochaine étapes du trajet
 * intégration de la boussole
 * mise à jour régulière de la position pendant le trajet 
 |}
