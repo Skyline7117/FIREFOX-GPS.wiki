@@ -26,7 +26,7 @@ Dans cet première partie, l'objectif est de se familiarisé avec les différent
 | 18/01/2016
 | Apprendre à afficher une carte OSM dans une page HTML avec Leaflet (Ziyad)
 |-
-| 25/01/2016
+| 25/02/2016
 | style="text-align:center;" | N/A
 | Apprendre à calculer ( et à recalculer en temps réel ) des routes
 |-
