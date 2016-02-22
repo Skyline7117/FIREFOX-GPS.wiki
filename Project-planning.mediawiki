@@ -51,11 +51,11 @@ Dans cet deuxième partie, il ns'agit de recomposé tous les différents module 
 | '''Détails'''
 |-
 | 08/02/2016
-| N/A
+| En phase de teste
 | Intégrer ces quatres composants en une seule application capable de fonctionner online en téléchargeant les cartes nécessaires déduites de la géolocalisation du smartphone
 |-
 | 08/02/2016
-| N/A
+| En phase de teste
 | Mise en place de l'ergonomie de l'application ainsi que toutes les règles de gestion en se basant sur les spécification fonctionnelles détaillé
 |-
 | 15/02/2016
