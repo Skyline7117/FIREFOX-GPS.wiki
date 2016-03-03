@@ -2,7 +2,7 @@
 
 Cheminement dans l'application : <code> ECRAN : > Accueil </code>
 
-L'écran d'accueil propose plusieurs fonctionnalité:
+Cet écran est le seul proposé par l'application FireGPS
 
 ====Fonctionnalité : Géolocalisation====
 
@@ -16,16 +16,15 @@ La fonctionnalité "Géolocalisation" permet de localisé l'utilisateur sur la c
 |-
 | <code> Carte : Affichage de la carte</code> 
 | Sur la carte : 
-* Un zoom se fait alors sur la carte à l'adresse indiqué
+* Lorsque l'utilisateur ouvre l'application, il est automatiquement géolocalisé
 *<u>un point bleu apparait à l'adresse de géolocalisation</u>
-De plus,il faut prendre en compte:
-* intégration de la boussole
+*<u>Le point bleu est entouré d'un cercle qui détail la précision de la géolocalisation</u>
 |-
 |}
 
-====Fonctionnalité : Itinéraire piéton====
+====Fonctionnalité : Itinéraire ====
 
-Cette fonctionnalité permet de calculer un itinéraire pour un trajet '''piéton''' à l'aide d'une adresse de départ et d'une adresse d'arriver.
+Cette fonctionnalité permet d'afficer un itinéraire sur la carte.
 
 {|class="wikitable"
 ! colspan="2" | Recherche itinéraire
@@ -39,54 +38,18 @@ Cette fonctionnalité permet de calculer un itinéraire pour un trajet '''piéto
 * La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
 * Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
 |-
-| <code> BOUTON : Calcul itinéraire</code> 
-| Ce bouton permet de calculer l'itinéraire à partir des deux adresse indiquer en prenant en compte les cartes '''piéton'''<br />
+| <code> BOUTON : Sélection adresse </code> 
+| Lorsque l'utilisatuer clique sur une des adresse proposé par la "liste de choix possible", deux itinéraire sont calculer<br />
 <br /> Une fois le calcul de l'itinéraire effectuer:
-* <u>un tracer en bleu de l'itinéraire se dessine sur la carte</u>
-* <u>un point vert apparait à l'adresse de départ</u>
+* <u>un ou deux tracer tracer en bleu de l'itinéraire se dessine sur la carte</u>
 * <u>un point rouge apparait à l'adresse d'arriver</u>
 |-
 | <code> Carte : Affichage de la carte</code> 
 | A partir de l'itinéraire calculer, l'itinéraire est afficher sur la carte.<br />
 Plusieurs élément sont à prendre en compte sur la carte
-* un zoom se fait alors sur la carte à l'adresse indiqué: 
-* un estimation du temps restant de trajet
-* les trois prochaine étapes du trajet
-* intégration de la boussole
-* mise à jour régulière de la position pendant le trajet 
-|}
-
-====Fonctionnalité : Itinéraire voiture====
-
-Cette fonctionnalité permet de calculer un itinéraire de pour une trajet '''voiture''' à l'aide d'une adresse de départ et d'une adresse d'arriver.
-
-{|class="wikitable"
-! colspan="2" | Recherche itinéraire
-|-
-| <code> Localisation : Adresse de départ</code> 
-| L'application récupère l'adresse de départ <br />
-|-
-| <code> CHAMPS : Adresse d'arriver</code> 
-| Ce champs permet de renseigner une chaine de caractère <br />
-* Valeur par défaut du champs: <code> "Veuillez saisir une adresse d'arriver" </code><br />
-* La Recherche de l'adresse se fait instantanément dès la saisi des premier caractère
-* Le résultat afficher est une liste de choix possible que l'utilisateur pourra sélectionner
-|-
-| <code> BOUTON : Calcul itinéraire</code> 
-| Ce bouton permet de calculer l'itinéraire à partir des deux adresse indiquer en prenant en compte les cartes '''voiture'''<br />
-<br /> Une fois le calcul de l'itinéraire effectuer:
-* <u>un tracer en bleu de l'itinéraire se dessine sur la carte</u>
-* <u>un point vert apparait à l'adresse de départ</u>
-* <u>un point rouge apparait à l'adresse d'arriver</u>
-|-
-| <code> Carte : Affichage de la carte</code> 
-| A partir de l'itinéraire calculer, l'itinéraire est afficher sur la carte.<br />
-Plusieurs élément sont à prendre en compte sur la carte
-* un zoom se fait alors sur la carte à l'adresse indiqué: 
-* un estimation du temps restant de trajet
-* les trois prochaine étapes du trajet
-* intégration de la boussole
-* mise à jour régulière de la position pendant le trajet 
+* un zoom se fait alors sur la carte à l'adresse indiqué
+* mise à jour régulière de la position pendant le trajet
+* mise à jour régulière de l'itinéraire calculer 
 |}
 
 ====Fonctionnalité : Mode hors-connexion====
@@ -103,20 +66,4 @@ La fonctionnalité "hors connexion" permet d'utilisé l'application sans être c
 | Sur la carte : 
 * un indicateur affiche que l'application est utilisé en mode hors-connexion
 |-
-|}
-
-====Fonctionnalité : Sauvegarde de position====
-
-La fonctionnalité "Sauvegarde de position" permet d'enregistrer une position sur la carte dans le but de pouvoir y accéder plus facilement en cliquant dessus ou en faisant une recherche des position sauvegarder.
-
-{|class="wikitable"
-! colspan="2" |  Sauvegarde de position
-|-
-| <code> BOUTON : Sauvegarde de positions</code> 
-| Lorsque l'utilisateur clique sur ce bouton, les coordonnée afficher sur la carte sont enregistrer
-|-
-| <code> Carte : Affichage de la carte</code> 
-| Sur la carte : 
-* une étoile s'affiche sur la carte à l'endroit dont la posions à été sauvegarder
-* en cliquant sur le l'étoile, l'utilisateur peut choisir de supprimer la localisation
 |}
