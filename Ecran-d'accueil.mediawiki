@@ -22,7 +22,7 @@ La fonctionnalité "Géolocalisation" permet de localisé l'utilisateur sur la c
 |-
 |}
 
-====Fonctionnalité : Itinéraire ====
+====Fonctionnalité : Itinéraire plan====
 
 Cette fonctionnalité permet d'afficer un itinéraire sur la carte.
 
@@ -47,10 +47,33 @@ Cette fonctionnalité permet d'afficer un itinéraire sur la carte.
 | <code> Carte : Affichage de la carte</code> 
 | A partir de l'itinéraire calculer, l'itinéraire est afficher sur la carte.<br />
 Plusieurs élément sont à prendre en compte sur la carte
-* un zoom se fait alors sur la carte à l'adresse indiqué
+* un zoom se fait alors sur la carte sur la position actuelle
 * mise à jour régulière de la position pendant le trajet
 * mise à jour régulière de l'itinéraire calculer 
+|-
+| <code> Etape : Affichage des étapes</code> 
+| A partir de l'itinéraire calculer, les différentes étapes de l'itinéraire sont afficher.<br />
+Il y a deux façon d'afficher les étapes
+* Par défaut: Seul la prochaine étape de l'itinéraire est afficher en haut de la carte
+* Secondaire: Si l'utilisateur clique sur l'étape afficher, toutes les étapes de l'itinéraire sont afficher. Il faut cliquer à nouveau sur les étapes afficher pour revenir sur l'affichage par défaut
 |}
+
+====Fonctionnalité : reconaissance vocale====
+
+La fonctionnalité "reconaissance vocale" permet de dicté l'adresse de destiantion
+
+{|class="wikitable"
+! colspan="2" |  Reconaissance vocale
+|-
+| <code> BOUTON : Télécharger la carte</code> 
+| Ce bouton permet de télécharger les différentes cartes directement sur le smarthphone pour pouvoir utilisé l'application en mode hors-connexion
+|-
+| <code> Carte : Affichage de la carte</code> 
+| Sur la carte : 
+* un indicateur affiche que l'application est utilisé en mode hors-connexion
+|-
+|}
+
 
 ====Fonctionnalité : Mode hors-connexion====
 
