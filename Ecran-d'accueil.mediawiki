@@ -1,3 +1,13 @@
+```ruby
+if options['auto']
+  require 'directory_watcher'
+  puts "Auto-regenerating enabled: #{source} -> #{destination}"
+  # ...
+else
+  puts "Building site: #{source} -> #{destination}"
+  # ...
+end
+```
 == Ecran d'Accueil==
 
 Cheminement dans l'application : <code> ECRAN : > Accueil </code>
