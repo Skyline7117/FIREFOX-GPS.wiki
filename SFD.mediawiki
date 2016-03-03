@@ -1,0 +1,93 @@
+=Spécification fonctionnelles détaillées=
+
+La spécification fonctionnelle est la description des fonctions d'un logiciel en vue de sa réalisation.
+
+La spécification fonctionnelle décrit dans le détail la façon dont les exigences seront prises en compte.
+
+==Standard de la carte==
+
+La carte doit permettre les fonctionnalité de base qui sont proposer ci-desous
+
+L'utilisatateur doit avoir la possibilité de se déplacer sur la carte 
+
+{|class="wikitable"
+! colspan="3" |  Mouvement de base sur la carte
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/zoom.3.png]]
+|Zoom avant 
+| Un bouton est disponible et permet d'effectuer un zoom avant. 
+Cette fonction ne nécéssite pas d'avoir un écran tactile
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Zoom.1.png]]
+|Zoom avant tactile
+| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
+Cette fonctionalité est uniquement disponible sur un écran tactile
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/zoom.4.png]]
+|Zoom arrière
+| Un bouton est disponible et permet d'effectuer un zoom avant. 
+Cette fonction ne nécéssite pas d'avoir un écran tactile
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Zoom.2.png]]
+|Zoom arrière tactile
+| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
+Cette fonctionalité est uniquement disponible sur un écran tactile
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Mouse.png]]
+|Déplacement souris avant
+| En cliquant sur la carte et en maintenant le clique, l'utilisateur peut déplacer la souris pour se dépacer sur la carte
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Touch.png]]
+|Déplacement tactile
+| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
+Cette fonctionalité est uniquement disponible sur un écran tactile
+|-
+|}
+
+==Géolocalisation==
+
+===Automatique===
+
+La fonctionnalité "Géolocalisation automatique" permet de localisé l'utilisateur sur la carte
+
+{|class="wikitable"
+! colspan="3" |  Géolocalisation automatique
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-blue.png]]
+| Géolocalisation
+| Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| Sur la carte
+| L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte. Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. A l'endroit ou l'utilisateur est géolocaliser sur la carte : 
+*un point bleu apparait à l'adresse de géolocalisation
+*Le point bleu est entouré d'un cercle qui détail la précision de la géolocalisation
+|-
+|}
+
+===Récupération d'une adresse===
+
+L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'adresse de celui-ci.
+
+{|class="wikitable"
+! colspan="3" |  Récupération adresse
+|-
+| [https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| Point sur la carte
+| Lorsque l'utilisateur clique sur un point sur la carte, l'adresse de ce point est récupérer.
+Cette fonctionalité est diponible avec la souris et un écran tactile
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| Sur la carte
+| L'adresse récuperer est afficher sur la carte dans une bulle
+*un point noir apparait à l'adresse sélectionner sur la carte
+*Le point noir possède une bulle qui indique l'adresse sur la carte
+|-
+|}
+
+==Recherche d'adresse==
+===Sélection d'une adresse===
+==Calcul d'itinéraire==
+===Tracer du parcours sur la carte===
+===Choix multiple de l'itinéraire===
+===Etape du parcours===
