@@ -66,14 +66,10 @@ La fonctionnalité "reconaissance vocale" permet de dicté l'adresse de destiant
 ! colspan="2" |  Reconaissance vocale
 |-
 | <code> BOUTON : Télécharger la carte</code> 
-| Ce bouton permet de télécharger les différentes cartes directement sur le smarthphone pour pouvoir utilisé l'application en mode hors-connexion
-|-
-| <code> Carte : Affichage de la carte</code> 
-| Sur la carte : 
-* un indicateur affiche que l'application est utilisé en mode hors-connexion
+| Ce bouton permet d'activer ou de désactiver la fonctionnalité de reconnaissance vocale
+| Une fois la fonctionalité activer, l'application accède au micro traduit un message vocale en message texte dans l'application
 |-
 |}
-
 
 ====Fonctionnalité : Mode hors-connexion====
 
