@@ -14,6 +14,11 @@ Présentation de toutes l'équipes projet
 | Didier Courtaud
 | didier.courtaud@univ-evry.fr
 |-
+| Ensseingnant
+| Coordinateur projet
+| Michel Buffa
+| micbuffa@gmail.com
+|-
 | Etudiant PARIS-SACLAY
 | Chef de projet MOA
 | Mohamed Ali HAMMOUD 
