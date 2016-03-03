@@ -72,7 +72,7 @@ L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'a
 {|class="wikitable"
 ! colspan="3" |  Récupération adresse
 |-
-| [https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
 | Point sur la carte
 | Lorsque l'utilisateur clique sur un point sur la carte, l'adresse de ce point est récupérer.
 Cette fonctionalité est diponible avec la souris et un écran tactile
