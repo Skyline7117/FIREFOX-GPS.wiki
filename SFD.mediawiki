@@ -86,6 +86,25 @@ Cette fonctionalité est diponible avec la souris et un écran tactile
 |}
 
 ==Recherche d'adresse==
+L'utilisateur doit pouvoir rechercher une adresse sur la carte.
+
+{|class="wikitable"
+! colspan="3" |  Recherche adresse
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| Recherche clavier
+| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. Dans ce cas l'utilisateur peut s'aider du clavier et taper les différents caractère. Attention, ce champs fonctionne par auto-complétion. Cet à dire que dès la saisie du premier caractère, une liste de choix se basant sur les caractère saisie est proposé. Attention, à chaque modification du champs d'autocomplétion, la liste des choix proposé doit être mis à jour.
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| Recherche voale
+| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. Dans ce cas l'utilisateur peut s'aider de la fonctionalité de "reconaissance vocale" à conditions bien sûr de disposé d'un micro. Un bouton à coter de la bar de recherche permet d'activer cette fonctionalité. Selon les périphérique, un message peut apparaitre pour demander l'activation du microphone. Le périphérique doit garder en mé^moire le choix d'activer le micro et non redemander à chaque fois l'autoriation à l'utilisateur d'accéder au micro. Une fois activer, le micro entegistre la saisie vocale, affiche la saisie dans la barre de rechercher et propose comme dans le premier cas un liste de choix possible.
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| Sur la carte
+| L'adresse saisie par le clavier ou saisie vocale est afficher dans le champs destiné à la recherche et un menu déroulent propose les différents choix possible.
+|-
+|}
+
 ===Sélection d'une adresse===
 ==Calcul d'itinéraire==
 ===Tracer du parcours sur la carte===
