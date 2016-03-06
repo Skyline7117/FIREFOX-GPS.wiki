@@ -15,32 +15,32 @@ L'utilisatateur doit avoir la possibilité de se déplacer sur la carte
 |-
 |[[]]
 |Zoom avant 
-| Un bouton est disponible et permet d'effectuer un zoom avant.
-Cette fonction ne nécéssite pas d'avoir un écran tactile.
+| <poem>Un bouton est disponible et permet d'effectuer un zoom avant.</poem>
+<poem>Cette fonction ne nécéssite pas d'avoir un écran tactile.</poem>
 |-
 |[[]]
 |Zoom avant tactile
-| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
-Cette fonctionalité est uniquement disponible sur un écran tactile. 
+| <poem>L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.</poem>
+<poem>Cette fonctionalité est uniquement disponible sur un écran tactile.</poem>
 |-
 |[[]]
 |Zoom arrière
-| Un bouton est disponible et permet d'effectuer un zoom avant.
-Cette fonction ne nécéssite pas d'avoir un écran tactile. 
+| <poem>Un bouton est disponible et permet d'effectuer un zoom avant.</poem>
+<poem>Cette fonction ne nécéssite pas d'avoir un écran tactile.</poem> 
 |-
 |[[]]
 |Zoom arrière tactile
-| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration. 
-Cette fonctionalité est uniquement disponible sur un écran tactile. 
+| <poem>L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.</poem>
+ <poem>Cette fonctionalité est uniquement disponible sur un écran tactile.</poem> 
 |-
 |[[]]
 |Déplacement souris avant
-|En cliquant sur la carte et en maintenant le clique, l'utilisateur peut déplacer la souris pour se dépacer sur la carte. 
+|<poem>En cliquant sur la carte et en maintenant le clique, l'utilisateur peut déplacer la souris pour se dépacer sur la carte.</poem>
 |-
 |[[]]
 | Déplacement tactile
-| L'utilisateur peut interagir avec son écran comme indiquer sur l'illustration. 
-Cette fonctionalité est uniquement disponible sur un écran tactile. 
+| <poem>L'utilisateur peut interagir avec son écran comme indiquer sur l'illustration.</poem>
+<poem>Cette fonctionalité est uniquement disponible sur un écran tactile.</poem>
 |-
 |}
 
