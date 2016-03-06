@@ -53,11 +53,11 @@ La fonctionnalité "Géolocalisation automatique" permet de localisé l'utilisat
 {|class="wikitable"
 ! colspan="3" |  Géolocalisation automatique
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-blue.png]]
+| [[]]
 | Géolocalisation
 | Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| [[]]
 | Sur la carte
 | L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte. Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. A l'endroit ou l'utilisateur est géolocaliser sur la carte : 
 *un point bleu apparait à l'adresse de géolocalisation
