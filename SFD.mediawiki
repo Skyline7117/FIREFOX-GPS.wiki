@@ -101,7 +101,7 @@ L'utilisateur doit pouvoir rechercher une adresse sur la carte.
 Dans ce cas l'utilisateur peut s'aider du clavier et taper les différents caractère. 
 
 Ce champs fonctionne par auto-complétion. Cet à dire que dès la saisie du premier caractère, une liste de choix se basant sur les caractère saisie est proposé. 
-‘’Attention, à chaque modification du champs d'autocomplétion, la liste des choix proposé doit être mis à jour.’’
+Attention, à chaque modification du champs d’auto-complétion, la liste des choix proposé doit être mis à jour.
 |-
 | [[]]
 | Recherche vocale
@@ -146,7 +146,7 @@ Comme décrit dans la partie "Recherche adresse", une fois que les différents c
 | Sur la carte
 | Il y à systématiquement deux itinéraires différents qui sont calculer et les itinéraires calculer sont afficher sur la carte avec un tracer bleu. 
 
-‘’Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte.’’ 
+Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte. 
 |-
 |}
 
