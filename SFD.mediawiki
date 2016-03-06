@@ -136,7 +136,7 @@ L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'a
 |-
 |}
 
-===Etape du parcours===
+==Etape du parcours==
  
 Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes du parcours
 
