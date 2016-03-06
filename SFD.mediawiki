@@ -15,27 +15,23 @@ L'utilisatateur doit avoir la possibilité de se déplacer sur la carte
 |-
 |[[]]
 |Zoom avant 
-| Un bouton est disponible et permet d'effectuer un zoom avant.<poem>
+| Un bouton est disponible et permet d'effectuer un zoom avant.
 Cette fonction ne nécéssite pas d'avoir un écran tactile.
- 
 |-
 |[[]]
 |Zoom avant tactile
 | L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
 Cette fonctionalité est uniquement disponible sur un écran tactile. 
- 
 |-
 |[[]]
 |Zoom arrière
 | Un bouton est disponible et permet d'effectuer un zoom avant.  
  Cette fonction ne nécéssite pas d'avoir un écran tactile. 
- 
 |-
 |[[]]
 |Zoom arrière tactile
 | L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration. 
  Cette fonctionalité est uniquement disponible sur un écran tactile. 
- 
 |-
 |[[]]
 |Déplacement souris avant
