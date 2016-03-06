@@ -15,7 +15,7 @@ L'utilisatateur doit avoir la possibilité de se déplacer sur la carte
 |-
 |[[]]
 |Zoom avant 
-| Un bouton est disponible et permet d'effectuer un zoom avant.<br /> 
+| Un bouton est disponible et permet d'effectuer un zoom avant.<br/> 
 Cette fonction ne nécéssite pas d'avoir un écran tactile.<br /> 
 
 |-
