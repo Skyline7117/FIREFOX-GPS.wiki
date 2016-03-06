@@ -95,7 +95,7 @@ L'utilisateur doit pouvoir rechercher une adresse sur la carte.
 {|class="wikitable"
 ! colspan="3" |  Recherche adresse
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/unnamed.png]]
 | Recherche clavier
 | Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. Dans ce cas l'utilisateur peut s'aider du clavier et taper les différents caractère. <br /><br />
 
@@ -103,7 +103,7 @@ Ce champs fonctionne par auto-complétion. Cet à dire que dès la saisie du pre
 
 Attention, à chaque modification du champs d’auto-complétion, la liste des choix proposé doit être mis à jour.
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/29009.png]]
 | Recherche vocale
 | Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. Dans ce cas l'utilisateur peut s'aider de la fonctionalité de "reconaissance vocale" à conditions bien sûr de disposé d'un micro.<br /><br />
 
@@ -113,7 +113,7 @@ Plusieurs éléments sont à notés:
 *le périphérique doit garder en mémoire le choix d'activer le micro et non redemander à chaque fois l'autoriation à l'utilisateur d'accéder au micro;
 * une fois activer, le micro entegistre la saisie vocale, affiche la saisie dans la barre de rechercher et propose comme dans le premier cas un liste de choix possible. 
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
 | Sur la carte
 |L'adresse saisie par le clavier ou saisie vocale est afficher dans le champs destiné à la recherche et un menu déroulent propose les différents choix possible.<br /><br />
 
@@ -132,7 +132,7 @@ Les itinéraire rechercher sont visible sur la carte.
 {|class="wikitable"
 ! colspan="3" |  Calcule itinéraire
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-blue.png]]
 | Adresse de départ
 | L'adresse de départ est automatiquement la position de l'utilisateur lorsque celui-ci un calcule d'itinéraire. 
 |-
