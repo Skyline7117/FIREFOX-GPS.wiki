@@ -53,7 +53,7 @@ La fonctionnalité "Géolocalisation automatique" permet de localisé l'utilisat
 {|class="wikitable"
 ! colspan="3" |  Géolocalisation automatique
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-blue.png]]
 | Géolocalisation
 | Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
 |-
@@ -91,4 +91,3 @@ L'utilisateur doit pouvoir rechercher une adresse sur la carte.
 
 
 ==Calcul d'itinéraire==
-
