@@ -162,5 +162,3 @@ Pour l'activer il suffit de glisser l
 * Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte.
 |-
 |}
-
-==Calcul d'itinéraire==
