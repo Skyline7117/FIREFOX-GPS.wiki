@@ -141,7 +141,7 @@ Les itinéraire rechercher sont visible sur la carte.
 | Adresse d'arriver
 | L'adresse d'arriver correspond à l'adresse saisie par l'utilisateur lors après effectuer la recherche d'adresse. 
 
-Comme décrit dans la partie "Recherche adresse", une fois que les différents choix possibles sont affichés, l'utilisateurs sélectionnes une adresse c'est clique de l'utilsisateur sur l'adresse qui lance le calcule de l'itinéraire. 
+Comme décrit dans la partie "Recherche adresse", une fois que les différents choix possibles sont affichés, l'utilisateur sélectionne une adresse. C'est le clique de l'utilsisateur sur l'adresse qui lance le calcule de l'itinéraire. 
 |-
 | [[]]
 | Sur la carte
