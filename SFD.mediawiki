@@ -1,8 +1,6 @@
 =Spécification fonctionnelles détaillées=
 
-La spécification fonctionnelle est la description des fonctions d'un logiciel en vue de sa réalisation.
-
-La spécification fonctionnelle décrit dans le détail la façon dont les exigences seront prises en compte.
+La spécification fonctionnelle est la description des fonctions d'un logiciel en vue de sa réalisation et décrit dans le détail la façon dont les exigences sont prises en compte.
 
 ==Standard de la carte==
 
@@ -185,5 +183,22 @@ Pour modifier le parcours, il suffit de défiler les étapes du parcours jusqu'a
 * un affichage réduit;
 * un affichage étendue;
 * la possibilité de changer d'itinéraire. 
+|-
+|}
+
+===Mode offline===
+
+L'application devrait entre en mesure de calculer des itinéraire même en mode hors-connexion.
+
+ Non disponible pour le moment.
+
+{|class="wikitable"
+! colspan="3" |  Mode offline
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| Sur la carte
+| L'application devrait tournée normalement même en absence de connexion. Il faudra au préalable télecharger les carte dans l'application.
+
+ Ce mode n'est pas encore disponible
 |-
 |}
