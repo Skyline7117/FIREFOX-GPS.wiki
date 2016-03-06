@@ -91,7 +91,7 @@ L'utilisateur doit pouvoir rechercher une adresse sur la carte.
 {|class="wikitable"
 ! colspan="3" |  Recherche adresse
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/unnamed.png]]
+| [[]]
 | Recherche clavier
 | Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. Dans ce cas l'utilisateur peut s'aider du clavier et taper les différents caractère. Attention, ce champs fonctionne par auto-complétion. Cet à dire que dès la saisie du premier caractère, une liste de choix se basant sur les caractère saisie est proposé. Attention, à chaque modification du champs d'autocomplétion, la liste des choix proposé doit être mis à jour.
 |-
