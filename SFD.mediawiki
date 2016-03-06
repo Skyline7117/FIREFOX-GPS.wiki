@@ -186,7 +186,7 @@ Pour modifier le parcours, il suffit de défiler les étapes du parcours jusqu'a
 |-
 |}
 
-===Mode offline===
+==Mode offline==
 
 L'application devrait entre en mesure de calculer des itinéraire même en mode hors-connexion.
 
