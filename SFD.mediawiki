@@ -13,12 +13,12 @@ L'utilisatateur doit avoir la possibilité de se déplacer sur la carte
 {|class="wikitable"
 ! colspan="3" |  Mouvement de base sur la carte
 |-
-|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/zoom.3.png]]
+|[[]]
 |Zoom avant 
 | Un bouton est disponible et permet d'effectuer un zoom avant. 
 Cette fonction ne nécéssite pas d'avoir un écran tactile
 |-
-|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Zoom.1.png]]
+|[[]]
 |Zoom avant tactile
 | L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
 Cette fonctionalité est uniquement disponible sur un écran tactile
@@ -28,16 +28,16 @@ Cette fonctionalité est uniquement disponible sur un écran tactile
 | Un bouton est disponible et permet d'effectuer un zoom avant. 
 Cette fonction ne nécéssite pas d'avoir un écran tactile
 |-
-|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Zoom.2.png]]
+|[[]]
 |Zoom arrière tactile
 | L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
 Cette fonctionalité est uniquement disponible sur un écran tactile
 |-
-|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Mouse.png]]
+|[[]]
 |Déplacement souris avant
 | En cliquant sur la carte et en maintenant le clique, l'utilisateur peut déplacer la souris pour se dépacer sur la carte
 |-
-|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Touch.png]]
+|[[]]
 |Déplacement tactile
 | L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
 Cette fonctionalité est uniquement disponible sur un écran tactile
@@ -51,19 +51,23 @@ Cette fonctionalité est uniquement disponible sur un écran tactile
 La fonctionnalité "Géolocalisation automatique" permet de localisé l'utilisateur sur la carte
 
 {|class="wikitable"
-! colspan="3" |  Géolocalisation automatique
+! colspan="3" |  Récupération adresse
 |-
 | [[]]
 | Géolocalisation
 | Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| [[]]
 | Sur la carte
-| L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte. Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. A l'endroit ou l'utilisateur est géolocaliser sur la carte : 
+| L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte. 
+
+Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. A l'endroit ou l'utilisateur est géolocaliser sur la carte : 
 *un point bleu apparait à l'adresse de géolocalisation
 *Le point bleu est entouré d'un cercle qui détail la précision de la géolocalisation
+
 |-
 |}
+
 
 ===Récupération d'une adresse===
 
@@ -72,12 +76,12 @@ L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'a
 {|class="wikitable"
 ! colspan="3" |  Récupération adresse
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| [[]]
 | Point sur la carte
 | Lorsque l'utilisateur clique sur un point sur la carte, l'adresse de ce point est récupérer.
 Cette fonctionalité est diponible avec la souris et un écran tactile
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| [[]]
 | Sur la carte
 | L'adresse récuperer est afficher sur la carte dans une bulle
 *un point noir apparait à l'adresse sélectionner sur la carte
@@ -88,6 +92,95 @@ Cette fonctionalité est diponible avec la souris et un écran tactile
 ==Recherche d'adresse==
 L'utilisateur doit pouvoir rechercher une adresse sur la carte.
 
+{|class="wikitable"
+! colspan="3" |  Recherche adresse
+|-
+| [[]]
+| Recherche clavier
+| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. 
+*Dans ce cas l'utilisateur peut s'aider du clavier et taper les différents caractère. Attention, ce champs fonctionne par auto-complétion. Cet à dire que dès la saisie du premier caractère, une liste de choix se basant sur les caractère saisie est proposé. 
 
+Attention, à chaque modification du champs d'autocomplétion, la liste des choix proposé doit être mis à jour.
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/29009.png]]
+| Recherche vocale
+| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. Dans ce cas l'utilisateur peut s'aider de la fonctionalité de "reconaissance vocale" à conditions bien sûr de disposé d'un micro. Un bouton à coter de la bar de recherche permet d'activer cette fonctionalité. Selon les périphérique, un message peut apparaitre pour demander l'activation du microphone. Le périphérique doit garder en mé^moire le choix d'activer le micro et non redemander à chaque fois l'autoriation à l'utilisateur d'accéder au micro. Une fois activer, le micro entegistre la saisie vocale, affiche la saisie dans la barre de rechercher et propose comme dans le premier cas un liste de choix possible.
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| Sur la carte
+|L'adresse saisie par le clavier ou saisie vocale est afficher dans le champs destiné à la recherche et un menu déroulent propose les différents choix possible. Pour sélectionner une adresse, il suffit de clicquer sur l'adresse choisie.
+|-
+|}
+
+===Itinéraire==
+Après avoir rechercher une adresse, un itinéraire doit être proposé à l'utilisateur.
+
+L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'adresse de celui-ci.
+
+{|class="wikitable"
+! colspan="3" |  Calul itinéraire
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| Adresse de départ
+| L'adresse de départ est automatiquement la position de l'utilisateur lorsque celui-ci un calcule d'itinéraire
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/29009.png]]
+| Adresse d'arriver
+| L'adresse d'arriver correspond à l'adresse saisie par l'utilisateur lors après effectuer la recherche d'adresse. Comme décrit dans la partie "Recherche adresse", une fois que les différent choiw possible sont afficher, l'utilisateur sélectionne une adresse, c'est clique de l'utilsisateur sur l'adresse qui lance le calcule de l'itinéraire.
+* Il y à systématiquement deux itinéraires différents qui sont calculer.
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| Sur la carte
+| Les itinéraires calculer sont afficher sur la carte avec un tracer bleu.
+* Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte.
+|-
+|}
+
+===Etape du parcours===
+ 
+Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes du parcours
+
+{|class="wikitable"
+! colspan="3" |  Etape du parcours
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| Affichage réduit
+| Par défaut, seules la prochaine étape du parcours est afficher avec les détails suivants:
+* La distance en mètre et en chiffre avant la prise en compte de la prochaine étape
+* La direction à prendre en compte sous forme d'image
+* Le nom de la rue en texte
+L'utilisateur est toujours géolocalisé et l'itinéraire toujours reclaculer en fonction de sa position. La prochaine étape du parcours est donc systématiquement mise à jour
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| Affichage complet
+| Cet affichage permet d'afficher à l'utilisateur toutes les étapes du parcours. Elle fonctionne exactement comme l'"affichage réduit" à la seul différence que sur smarthphone elle la liste deroulante peut prendre tout l'écran.
+
+Pour l'activer il suffit de glisser l
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+| Sur la carte
+| Les itinéraires calculer sont afficher sur la carte avec un tracer bleu.
+* Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte.
+|-
+|}
+
+
+
+
+
+
+{|class="wikitable"
+! colspan="3" |  Géolocalisation automatique
+|-
+| [[]]
+| Géolocalisation
+| Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
+|-
+| [[]]
+| Sur la carte
+| L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte. Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. A l'endroit ou l'utilisateur est géolocaliser sur la carte : 
+*un point bleu apparait à l'adresse de géolocalisation
+*Le point bleu est entouré d'un cercle qui détail la précision de la géolocalisation
+|-
+|}
 
 ==Calcul d'itinéraire==
