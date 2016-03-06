@@ -16,31 +16,37 @@ L'utilisatateur doit avoir la possibilité de se déplacer sur la carte
 |[[]]
 |Zoom avant 
 | Un bouton est disponible et permet d'effectuer un zoom avant. 
-Cette fonction ne nécéssite pas d'avoir un écran tactile
+Cette fonction ne nécéssite pas d'avoir un écran tactile.
+<br>
 |-
 |[[]]
 |Zoom avant tactile
 | L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
-Cette fonctionalité est uniquement disponible sur un écran tactile
+<br>Cette fonctionalité est uniquement disponible sur un écran tactile.
+<br>
 |-
 |[[]]
 |Zoom arrière
 | Un bouton est disponible et permet d'effectuer un zoom avant. 
-Cette fonction ne nécéssite pas d'avoir un écran tactile
+<br>Cette fonction ne nécéssite pas d'avoir un écran tactile.
+<br>
 |-
 |[[]]
 |Zoom arrière tactile
 | L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
-Cette fonctionalité est uniquement disponible sur un écran tactile
+<br>Cette fonctionalité est uniquement disponible sur un écran tactile.
+<br>
 |-
 |[[]]
 |Déplacement souris avant
-| En cliquant sur la carte et en maintenant le clique, l'utilisateur peut déplacer la souris pour se dépacer sur la carte
+|En cliquant sur la carte et en maintenant le clique, l'utilisateur peut déplacer la souris pour se dépacer sur la carte.
+<br>
 |-
 |[[]]
 |Déplacement tactile
-| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
-Cette fonctionalité est uniquement disponible sur un écran tactile
+| L'utilisateur peut interagir avec son écran comme indiquer sur l'illustration.
+<br>Cette fonctionalité est uniquement disponible sur un écran tactile.
+<br>
 |-
 |}
 
@@ -56,18 +62,18 @@ La fonctionnalité "Géolocalisation automatique" permet de localisé l'utilisat
 | [[]]
 | Géolocalisation
 | Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
+<br>
 |-
 | [[]]
 | Sur la carte
-| L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte. 
-
+| L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte.
+<br>
 Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. A l'endroit ou l'utilisateur est géolocaliser sur la carte : 
-*un point bleu apparait à l'adresse de géolocalisation
-*Le point bleu est entouré d'un cercle qui détail la précision de la géolocalisation
-
+*un point bleu apparait à l'adresse de géolocalisation;
+*le point bleu est entouré d'un cercle qui détail la précision de la géolocalisation.
+<br>
 |-
 |}
-
 
 ===Récupération d'une adresse===
 
@@ -79,17 +85,20 @@ L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'a
 | [[]]
 | Point sur la carte
 | Lorsque l'utilisateur clique sur un point sur la carte, l'adresse de ce point est récupérer.
-Cette fonctionalité est diponible avec la souris et un écran tactile
+<br>Cette fonctionalité est diponible avec la souris et un écran tactile.
+<br>
 |-
 | [[]]
 | Sur la carte
-| L'adresse récuperer est afficher sur la carte dans une bulle
-*un point noir apparait à l'adresse sélectionner sur la carte
-*Le point noir possède une bulle qui indique l'adresse sur la carte
+| L'adresse récuperer est afficher sur la carte dans une bulle:
+*un point noir apparait à l'adresse sélectionner sur la carte;
+*Le point noir possède une bulle qui indique l'adresse sur la carte.
+<br>
 |-
 |}
 
 ==Recherche d'adresse==
+
 L'utilisateur doit pouvoir rechercher une adresse sur la carte.
 
 {|class="wikitable"
@@ -97,40 +106,61 @@ L'utilisateur doit pouvoir rechercher une adresse sur la carte.
 |-
 | [[]]
 | Recherche clavier
-| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. 
-*Dans ce cas l'utilisateur peut s'aider du clavier et taper les différents caractère. Attention, ce champs fonctionne par auto-complétion. Cet à dire que dès la saisie du premier caractère, une liste de choix se basant sur les caractère saisie est proposé. 
-
-Attention, à chaque modification du champs d'autocomplétion, la liste des choix proposé doit être mis à jour.
+| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver.
+<br> 
+Dans ce cas l'utilisateur peut s'aider du clavier et taper les différents caractère. 
+<br>
+Ce champs fonctionne par auto-complétion. Cet à dire que dès la saisie du premier caractère, une liste de choix se basant sur les caractère saisie est proposé. Attention, à chaque modification du champs d'autocomplétion, la liste des choix proposé doit être mis à jour.
+<br>
 |-
 | [[]]
 | Recherche vocale
-| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. Dans ce cas l'utilisateur peut s'aider de la fonctionalité de "reconaissance vocale" à conditions bien sûr de disposé d'un micro. Un bouton à coter de la bar de recherche permet d'activer cette fonctionalité. Selon les périphérique, un message peut apparaitre pour demander l'activation du microphone. Le périphérique doit garder en mé^moire le choix d'activer le micro et non redemander à chaque fois l'autoriation à l'utilisateur d'accéder au micro. Une fois activer, le micro entegistre la saisie vocale, affiche la saisie dans la barre de rechercher et propose comme dans le premier cas un liste de choix possible.
+| Pour rechercher une adresse sur la carte, l'utilisateur à deux méthode d'y arriver. 
+<br>
+Dans ce cas l'utilisateur peut s'aider de la fonctionalité de "reconaissance vocale" à conditions bien sûr de disposé d'un micro. Plusieurs éléments sont à notés:
+*un bouton à coter de la barre de recherche permet d'activer cette fonctionnalité;
+*selon les périphérique, un message peut apparaitre pour demander l'activation du microphone;
+*le périphérique doit garder en mémoire le choix d'activer le micro et non redemander à chaque fois l'autoriation à l'utilisateur d'accéder au micro;
+* une fois activer, le micro entegistre la saisie vocale, affiche la saisie dans la barre de rechercher et propose comme dans le premier cas un liste de choix possible.
+<br>
 |-
 | [[]]
 | Sur la carte
-|L'adresse saisie par le clavier ou saisie vocale est afficher dans le champs destiné à la recherche et un menu déroulent propose les différents choix possible. Pour sélectionner une adresse, il suffit de clicquer sur l'adresse choisie.
+|L'adresse saisie par le clavier ou saisie vocale est afficher dans le champs destiné à la recherche et un menu déroulent propose les différents choix possible. 
+<br>
+Pour sélectionner une adresse, il suffit de cliquer sur l'adresse choisie. Ceci permettra de déclencher le calcule de l'itinéraire.
+<br>
 |-
 |}
 
 ==Itinéraire==
+
 Après avoir rechercher une adresse, un itinéraire doit être proposé à l'utilisateur.
 
+===Calcule d'itinéraire===
+
+Les itinéraire rechercher sont visible sur la carte.
+
 {|class="wikitable"
-! colspan="3" |  Calul itinéraire
+! colspan="3" |  Calcule itinéraire
 |-
 | [[]]
 | Adresse de départ
 | L'adresse de départ est automatiquement la position de l'utilisateur lorsque celui-ci un calcule d'itinéraire
+<br>
 |-
 | [[]]
 | Adresse d'arriver
-| L'adresse d'arriver correspond à l'adresse saisie par l'utilisateur lors après effectuer la recherche d'adresse. Comme décrit dans la partie "Recherche adresse", une fois que les différent choiw possible sont afficher, l'utilisateur sélectionne une adresse, c'est clique de l'utilsisateur sur l'adresse qui lance le calcule de l'itinéraire.
-* Il y à systématiquement deux itinéraires différents qui sont calculer.
+| L'adresse d'arriver correspond à l'adresse saisie par l'utilisateur lors après effectuer la recherche d'adresse. 
+<br>
+Comme décrit dans la partie "Recherche adresse", une fois que les différents choix possibles sont affichés, l'utilisateurs sélectionnes une adresse c'est clique de l'utilsisateur sur l'adresse qui lance le calcule de l'itinéraire.
+<br>
 |-
 | [[]]
 | Sur la carte
-| Les itinéraires calculer sont afficher sur la carte avec un tracer bleu.
-* Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte.
+| Il y à systématiquement deux itinéraires différents qui sont calculer et les itinéraires calculer sont afficher sur la carte avec un tracer bleu.
+<br>Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte.
+<br>
 |-
 |}
 
@@ -147,16 +177,28 @@ Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes
 * La distance en mètre et en chiffre avant la prise en compte de la prochaine étape
 * La direction à prendre en compte sous forme d'image
 * Le nom de la rue en texte
-L'utilisateur est toujours géolocalisé et l'itinéraire toujours reclaculer en fonction de sa position. La prochaine étape du parcours est donc systématiquement mise à jour
+<br>L'utilisateur est toujours géolocalisé et l'itinéraire toujours recalculer en fonction de sa position. La prochaine étape du parcours est donc systématiquement mise à jour.
+<br>
 |-
 | [[]]
 | Adresse étendue
 | Cet affichage permet d'afficher à l'utilisateur toutes les étapes du parcours. Elle fonctionne exactement comme l'"affichage réduit" à la seul différence que sur smarthphone elle la liste deroulante peut prendre tout l'écran.
-Pour l'activer il suffit de glisser l
+<br>
+Pour activer l'"affichage étendue" il suffit de glisser le doigt sur le prochaine étape afficher dans l'"affichage réduit".
+|-
+| [[]]
+| Changement de parcours
+| Comme préciser la partie "Calcule d'itinéraire", il peut y avoir plusieurs itinéraires possible. Cependant un seuls parcours peut être détailler à la fois. 
+<br>
+Pour modifier le parcours, il suffit de défiler les étapes du parcours jusqu'a la dernière étape. Les autres parcours disponible seront alors sélectionnante et modifierons directement les différentes étapes du parcours.
+<br>
 |-
 | [[]]
 | Sur la carte
-| Les itinéraires calculer sont afficher sur la carte avec un tracer bleu.
-* Attention, parfois certains tronçons de l'itinéraire sont identique et on ne peut pas faire la distinction lors de l'affichage de la carte.
+| Les parcours calculer sont afficher sur la carte avec les éléments suivants:
+* un affichage réduit;
+* un affichage étendue;
+* la possibilité de changer d'itinéraire.
+<br>
 |-
 |}
