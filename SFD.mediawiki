@@ -134,7 +134,7 @@ Après avoir rechercher une adresse, un itinéraire doit être proposé à l'uti
 |-
 |}
 
-==Etape du parcours==
+===Etape du parcours===
 
 Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes du parcours
 
