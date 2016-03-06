@@ -163,11 +163,6 @@ Pour l'activer il suffit de glisser l
 |-
 |}
 
-
-
-
-
-
 {|class="wikitable"
 ! colspan="3" |  Géolocalisation automatique
 |-
