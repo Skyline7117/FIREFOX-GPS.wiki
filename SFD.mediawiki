@@ -157,7 +157,7 @@ Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes
 {|class="wikitable"
 ! colspan="3" |  Etape du parcours
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/bouton-carre-menu_318-67898.png.jpeg]]
+| [[]]
 | Affichage réduit
 | Par défaut, seules la prochaine étape du parcours est afficher avec les détails suivants:
 * la distance en mètre et en chiffre avant la prise en compte de la prochaine étape;
