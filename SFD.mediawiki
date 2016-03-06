@@ -157,7 +157,7 @@ Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes
 {|class="wikitable"
 ! colspan="3" |  Etape du parcours
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/519712-220_ArrowTurnRight-128.png]]
 | Affichage réduit
 | Par défaut, seules la prochaine étape du parcours est afficher avec les détails suivants:
 * la distance en mètre et en chiffre avant la prise en compte de la prochaine étape;
@@ -167,13 +167,13 @@ Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes
 L'utilisateur est toujours géolocalisé et l'itinéraire toujours recalculer en fonction de sa position. La prochaine étape du parcours est donc systématiquement mise à jour. 
 
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/1457310994_Untitled-2-31.png]]
 | Adresse étendue
 | Cet affichage permet d'afficher à l'utilisateur toutes les étapes du parcours. Elle fonctionne exactement comme l'"affichage réduit" à la seul différence que sur smarthphone elle la liste deroulante peut prendre tout l'écran. 
 
 Pour activer l'"affichage étendue" il suffit de glisser le doigt sur le prochaine étape afficher dans l'"affichage réduit". 
 |-
-| [[]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/1457310577_flow-switch.png]]
 | Changement de parcours
 | Comme préciser la partie "Calcule d'itinéraire", il peut y avoir plusieurs itinéraires possible. Cependant un seuls parcours peut être détailler à la fois.<br /><br /> 
 
