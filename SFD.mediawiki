@@ -118,7 +118,7 @@ L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'a
 | Adresse de départ
 | L'adresse de départ est automatiquement la position de l'utilisateur lorsque celui-ci un calcule d'itinéraire
 |-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/local-icon-black.png]]
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/29009.png]]
 | Adresse d'arriver
 | L'adresse d'arriver correspond à l'adresse saisie par l'utilisateur lors après effectuer la recherche d'adresse. Comme décrit dans la partie "Recherche adresse", une fois que les différent choiw possible sont afficher, l'utilisateur sélectionne une adresse, c'est clique de l'utilsisateur sur l'adresse qui lance le calcule de l'itinéraire.
 * Il y à systématiquement deux itinéraires différents qui sont calculer.
