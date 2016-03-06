@@ -74,7 +74,7 @@ Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. 
 L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'adresse de celui-ci.
 
 {|class="wikitable"
-! colspan="3" |  Récupération adresse
+! colspan="3" | Récupération adresse
 |-
 | [[]]
 | Point sur la carte
@@ -115,8 +115,6 @@ Attention, à chaque modification du champs d'autocomplétion, la liste des choi
 ==Itinéraire==
 Après avoir rechercher une adresse, un itinéraire doit être proposé à l'utilisateur.
 
-L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'adresse de celui-ci.
-
 {|class="wikitable"
 ! colspan="3" |  Calul itinéraire
 |-
@@ -137,11 +135,12 @@ L'utilisateur doit pouvoir sélectionner un point sur la carte et récuperer l'a
 |}
 
 ==Etape du parcours==
- 
+
 Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes du parcours
 
 {|class="wikitable"
 ! colspan="3" |  Etape du parcours
+|-
 | [[]]
 | Affichage réduit
 | Par défaut, seules la prochaine étape du parcours est afficher avec les détails suivants:
@@ -151,9 +150,8 @@ Une fois l'itinéraire calculer, l'utilisateur à accès au différentes étapes
 L'utilisateur est toujours géolocalisé et l'itinéraire toujours reclaculer en fonction de sa position. La prochaine étape du parcours est donc systématiquement mise à jour
 |-
 | [[]]
-| Affichage complet
+| Adresse étendue
 | Cet affichage permet d'afficher à l'utilisateur toutes les étapes du parcours. Elle fonctionne exactement comme l'"affichage réduit" à la seul différence que sur smarthphone elle la liste deroulante peut prendre tout l'écran.
-
 Pour l'activer il suffit de glisser l
 |-
 | [[]]
