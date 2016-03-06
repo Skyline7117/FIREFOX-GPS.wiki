@@ -163,19 +163,4 @@ Pour l'activer il suffit de glisser l
 |-
 |}
 
-{|class="wikitable"
-! colspan="3" |  Géolocalisation automatique
-|-
-| [[]]
-| Géolocalisation
-| Ce bouton permet d'afficher sur la carte la position actuelle de l'utilisateur.
-|-
-| [[]]
-| Sur la carte
-| L'utilisateur doit être en permanance géolocalisé. Par exemple, dès l'instant ou l'utilisateur se connecte, la position de l'utilisateur doit être afficher sur la carte. Si l'utilisateur se déplace, sa position doit être mise à jour sur la carte. A l'endroit ou l'utilisateur est géolocaliser sur la carte : 
-*un point bleu apparait à l'adresse de géolocalisation
-*Le point bleu est entouré d'un cercle qui détail la précision de la géolocalisation
-|-
-|}
-
 ==Calcul d'itinéraire==
