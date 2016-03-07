@@ -55,19 +55,6 @@ Actuellement, l'application est uniquement disponible pour le moments via les ur
 * la recherche vocale
 Ensuite, il faut sélectionner votre adresse correspondante.
 |-
-
-|}
-
-
-{|class="wikitable"
-! colspan="2" | 1. Sélection d'une adresse
-|-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/recherche.png]]
-| Pour rechercher un itinéraire vous devez rechercher l'adresse à l'aide de la barre recherche. Vous disposez de deux choix possible :
-* La saisie clavier qui fonctionne par auto-complétion
-* la recherche vocale
-Ensuite, il faut sélectionner votre adresse correspondante.
-|-
 ! colspan="2" | 2. Aperçu de l'itinéraire avec la carte
 |-
 | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/7.png]]
