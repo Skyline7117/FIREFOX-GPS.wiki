@@ -9,18 +9,12 @@ Ceci est un récapitulatif de toutes les version existante ou futur de l'applica
 | Cette version embarque les fonctionnalité suivantes:
 * Géolocalisation
 * Recherche d'une adresse
-* Calcul d'un itinéraire piéton 
+* Calcul d'un itinéraire
+* Lecture vocale
+* Recherche vocale
 |-
 | <code> Version 1.1 ==> en développement</code> 
-| Cette version embarque les fonctionnalité suivantes:
-* Sauvegarde d'une position
-|-
-| <code> Version 1.2 ==> développement futur</code> 
-| Cette version embarque les fonctionnalité suivantes:
-* Calcul d'un itinéraire voiture
-|-
-| <code> Version 1.3 ==> développement futur</code> 
-| Cette version embarque les fonctionnalité suivantes:
-* Proposition de plusieurs itinéraire
+| Il s'agit d'une version future que devra embarquer les fonctionnalités suivantes:
+* Mode offline
 |-
 |}
