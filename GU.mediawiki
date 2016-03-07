@@ -30,8 +30,7 @@ Actuellement, l'application est uniquement disponible pour le moments via les ur
 ! colspan="2" | Géolocalisation
 |-
 | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/3.png]]
-| Pour vous géolocaliser sur la carte:
-* cliquer sur la petite flèche
+| Pour vous géolocaliser sur la carte cliquer sur la petite flèche
 |-
 |}
 
@@ -41,8 +40,7 @@ Actuellement, l'application est uniquement disponible pour le moments via les ur
 ! colspan="2" | Markeur
 |-
 | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/4.png]]
-| Pour récupérer une adresse sur la carte:
-* cliquer sur un point de la carte
+| Pour récupérer une adresse sur la carte cliquer sur un point de la carte
 |-
 |}
 
@@ -63,14 +61,15 @@ Ensuite, il faut sélectionner votre adresse correspondante.
 
 {|class="wikitable"
 ! colspan="2" | 1. Sélection d'une adresse
-! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/recherche.png]]
 |-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/recherche.png]]
 | Pour rechercher un itinéraire vous devez rechercher l'adresse à l'aide de la barre recherche. Vous disposez de deux choix possible :
 * La saisie clavier qui fonctionne par auto-complétion
 * la recherche vocale
 Ensuite, il faut sélectionner votre adresse correspondante.
 |-
 ! colspan="2" | 2. Aperçu de l'itinéraire avec la carte
+|-
 | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/7.png]]
 | Le calcul de votre itinéraire se fera automatiquement à partir de votre localisation. Cet aperçu correspond à l'écran réduit de l'itinéraire.
 |-
