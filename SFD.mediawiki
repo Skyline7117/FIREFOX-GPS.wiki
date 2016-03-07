@@ -2,8 +2,6 @@
 
 La spécification fonctionnelle est la description des fonctions d'un logiciel en vue de sa réalisation et décrit dans le détail la façon dont les exigences sont prises en compte.
 
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/1.PNG]]
-
 ==Standard de la carte==
 
 La carte doit permettre les fonctionnalité de base qui sont proposer ci-desous
