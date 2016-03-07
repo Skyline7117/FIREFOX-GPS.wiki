@@ -24,6 +24,20 @@ Actuellement, l'application est uniquement disponible pour le moments via les ur
 * Lien du site d'hébergement du GPS : [http://nicevry.site88.net Fire-GPS web version]
 * Lien du site d'hébergement du GPS mobile : [http://nicevrymobile.comli.com Fire-GPS mobile version]
 
+==Menu principale==
+
+{|class="wikitable"
+! colspan="2" | Menu
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/10.png]]
+| Dans un premier temps, rendez vous sur le menu
+! colspan="2" | A propos
+|-
+| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/11.png]]
+| Pour consulter les information de l'application il vous suffit de cliquer sur l'onglet à propos
+|-
+|}
+
 ==Géolocalisation==
 
 {|class="wikitable"
@@ -69,19 +83,5 @@ Ensuite, il faut sélectionner votre adresse correspondante.
 |-
 | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/9.png]]
 | Pour modifier l'itinéraire, descendez à la dernière étape de l'itinéraire pour sélectionner un autre trajet.
-|-
-|}
-
-==A propos==
-
-{|class="wikitable"
-! colspan="2" | Menu
-|-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/10.png]]
-| Dans un premier temps, rendez vous sur le menu
-! colspan="2" | A propos
-|-
-| [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/11.png]]
-| Pour consulter les information de l'application il vous suffit de cliquer sur l'onglet à propos
 |-
 |}
