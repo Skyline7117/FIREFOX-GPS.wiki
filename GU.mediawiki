@@ -24,6 +24,46 @@ Actuellement, l'application est uniquement disponible pour le moments via les ur
 * Lien du site d'hébergement du GPS : [http://nicevry.site88.net Fire-GPS web version]
 * Lien du site d'hébergement du GPS mobile : [http://nicevrymobile.comli.com Fire-GPS mobile version]
 
+==Standard de la carte==
+
+La carte doit permettre les fonctionnalité de base qui sont proposer ci-desous
+
+L'utilisatateur doit avoir la possibilité de se déplacer sur la carte 
+
+{|class="wikitable"
+! colspan="3" |  Mouvement de base sur la carte
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/zoom.3.png]]
+|Zoom avant 
+| Un bouton est disponible et permet d'effectuer un zoom avant.
+Cette fonction ne nécéssite pas d'avoir un écran tactile.
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Zoom.1.png]]
+|Zoom avant tactile
+| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
+Cette fonctionalité est uniquement disponible sur un écran tactile.
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/zoom.4.png]]
+|Zoom arrière
+| Un bouton est disponible et permet d'effectuer un zoom avant.
+Cette fonction ne nécéssite pas d'avoir un écran tactile. 
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Zoom.2.png]]
+|Zoom arrière tactile
+| L'utilisatuer peut interagir avec son écran comme indiquer sur l'illustration.
+Cette fonctionalité est uniquement disponible sur un écran tactile. 
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Mouse.png]]
+|Déplacement souris
+|En cliquant sur la carte et en maintenant le clique, l'utilisateur peut déplacer la souris pour se dépacer sur la carte.
+|-
+|[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/Hand-Touch-2-icon.png]]
+| Déplacement tactile
+| L'utilisateur peut interagir avec son écran comme indiquer sur l'illustration.
+Cette fonctionalité est uniquement disponible sur un écran tactile.
+|-
+|}
+
 ==Menu principale==
 
 {|class="wikitable"
