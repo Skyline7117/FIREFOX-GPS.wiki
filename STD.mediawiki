@@ -18,40 +18,60 @@ Par défaut toutes les interactions de la souris et tactiles sur la carte sont p
 
 ==Marqueur==
 On peut ajouter facilement un marqueur au clique de l'utilisateur sur la carte grâce à la fonction :
-L.marker
+<br/> <br/>
+<code>Fonction : L.marker<code/>
 
 ==Cercle==
 Pour indiquer la position de l'utilisateur sur la carte avec la fonction suivante : 
-L.circle
+<br/> <br/> 
+<code>Fonction : L.circle<code/>
 
 ==Popups==
 Popups sont généralement utilisés pour afficher l'adresse ou se trouve le marqueur :
-marker.bindPopup
+<br/> <br/> 
+<code>Fonction : marker.bindPopup<code/>
 
 ==Géolocalisation==
-getGeolocalisation est une fonction qui est activé par le clique de l'utilisateur sur la petite flèche située en bas à droite  
+getGeolocalisation est une fonction qui est activé par le clique de l'utilisateur sur la petite flèche située en bas à droite :
+<br/> <br/>
+<code>Fonction : getGeolocalisation<code/>
+
 
 ===Automatique===
-onLocationFound est une fonction qui permet de localiser l'utilisateur lors de l'ouverture de l'application 
+onLocationFound est une fonction qui permet de localiser l'utilisateur lors de l'ouverture de l'application :
+<br/> <br/>
+<code> Fonction : onLocationFound<code/>
 
 ===Récupération d'une adresse===
-La fonction chooseAdresse récupère l'adresse, la latitude et la longitude lors du clique de l'utilisateur et l'affiche sur la carte avec un marqueur 
+La fonction chooseAdresse récupère l'adresse, la latitude et la longitude lors du clique de l'utilisateur et l'affiche sur la carte avec un marqueur :
+<br/> <br/>
+<code> Fonction : chooseAdresse<code/>
 
 ==Recherche d'adresse==
-La fonction search_adresse récupère la saisie de l'utilisateur est lui propose différentes adresses qui correspond à sa recherche 
+La fonction search_adresse récupère la saisie de l'utilisateur est lui propose différentes adresses qui correspond à sa recherche :
+<br/> <br/>
+<code> Fonction : search_adresse<code/>
+
 Le mécanisme d'autocomplétion a été mis en place pour faciliter l'utilisateur dans la recherche d'une adresse.
 
 ==Url==
-Une fonction a été créée pour ajouter à l'Url l'adresse, la latitude et la longitude lors du clique de l'utilisateur sur une adresse qui lui est proposée  
+Une fonction a été créée pour ajouter à l'Url l'adresse, la latitude et la longitude lors du clique de l'utilisateur sur une adresse qui lui est proposée :
+<br/> <br/>
+<code> Fonction : ...............<code/>
+
 
 ==Lecture du parcours==
-La fonction Speech permet de lire le parcours à haute voix pour guider l'utilisateur. 
+La fonction Speech permet de lire le parcours à haute voix pour guider l'utilisateur :
+<br/> <br/>
+<code> Fonction : Speech <code/>
 
 ==Reconnaissance Vocale==
-L'utilisateur peut rechercher une adresse oralement 
+L'utilisateur peut rechercher une adresse oralement :
+<br/> <br/>
+<code> Fonction : Speech <code/>
 
 ==Itinéraire==
-L'API routing 
+L'API routing  :
 
 ===Calcule d'itinéraire===
 
