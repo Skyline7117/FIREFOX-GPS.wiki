@@ -9,13 +9,15 @@ L'application Fire-GPS permet de sélectionner un itinéraire et de le suivre en
 * Lien du site de téléchargement : [https://marketplace.firefox.com/?lang=fr-fr Market Place de Firefox OS]
 
 '''Attention : Fire-GPS à été développer pour être compatible sur Firefox OS'''
-
+<br /><br />
 Une fois télécharger, voici un exemple d'aperçu de votre écran:
-
+<br /><br />
 {|class="wikitable"
 ! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/1.PNG]]
-! colspan="2" | Le logo de l'application est le suivant : 
-* [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+|-
+| Le logo de l'application est le suivant : <br /><br />[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/accueil_google_maps.png]]
+|-
+|}
 
 Actuellement, l'application est uniquement disponible pour le moments via les url suivantes:
 * Lien du site d'hébergement du GPS : [http://nicevry.site88.net Fire-GPS web version]
@@ -25,29 +27,55 @@ Actuellement, l'application est uniquement disponible pour le moments via les ur
 
 {|class="wikitable"
 ! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/3.png]]
-! colspan="2" | Pour vous géolocaliser sur la carte:
-* cliquer sur le bouton correspondant à la petite flèche.
+|-
+| Pour vous géolocaliser sur la carte: <br /><br /> 
+* cliquer sur la petite flèche
+|-
+|}
 
 ==Markeur sur la carte==
 
 {|class="wikitable"
-! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/3.png]]
-! colspan="2" | Pour récupérer une adresse sur la carte:
-* cliquer sur un point de la 
-
+! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/4.png]]
+|-
+| Pour récupérer une adresse sur la carte:
+* cliquer sur un point de la carte
 |-
 |}
 
+==Recherche d'un itinéraire==
 
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/2.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/3.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/4.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/5.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/6.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/7.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/8.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/9.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/10.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/11.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/12.PNG]]
-[[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/RECHERCHE.PNG]]
+{|class="wikitable"
+! colspan="2" | 1. Sélection d'une adresse
+! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/recherche.png]]
+|-
+| Pour rechercher un itinéraire vous devez rechercher l'adresse à l'aide de la barre recherche. Vous disposez de deux choix possible :
+* La saisie clavier qui fonctionne par auto-complétion
+* la recherche vocale
+Ensuite, il faut sélectionner votre adresse correspondante.
+|-
+|}
+
+{|class="wikitable"
+! colspan="2" | 2. Aperçu de l'itinéraire avec la carte 
+! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/7.png]]
+|-
+| Le calcul de votre itinéraire se fera automatiquement à partir de votre localisation. Cet aperçu correspond à l'écran réduit de l'itinéraire.
+|-
+|}
+
+{|class="wikitable"
+! colspan="2" | 3. Aperçu de l'itinéraire avec toutes les étapes
+! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/9.png]]
+|-
+| Le calcul de votre itinéraire se fera automatiquement à partir de votre localisation. Cet aperçu correspond à l'écran complet de l'itinéraire.
+|-
+|}
+
+{|class="wikitable"
+! colspan="2" | 4. Changement de l'itinéraire
+! colspan="2" | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/9.png]]
+|-
+| Pour modifier l'itinéraire, descendez à la dernière étape de l'itinéraire pour sélectionner un autre trajet.
+|-
+|}
