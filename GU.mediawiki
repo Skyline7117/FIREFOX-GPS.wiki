@@ -31,6 +31,7 @@ Actuellement, l'application est uniquement disponible pour le moments via les ur
 |-
 | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/10.png]]
 | Dans un premier temps, rendez vous sur le menu
+|-
 ! colspan="2" | A propos
 |-
 | [[https://github.com/Skyline7117/FIREFOX-GPS/blob/master/documentation/11.png]]
